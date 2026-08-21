@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Raditya Le, Lawliet, S.H., M.H., Ph.D. — Curriculum Vitae</title>
+<meta name="description" content="Curriculum Vitae interaktif Raditya Lalu J. Le, Lawliet, Associate Litigasi Senior.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,500&family=Cormorant+Garamond:ital@1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- Reading progress ribbon -->
+<div class="progress-ribbon" id="progressRibbon" aria-hidden="true"></div>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">RLL</span>
+      <span class="brand-text">Raditya Le, Lawliet</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+      <a href="#about" class="nav-link" data-section="about">Profil</a>
+      <a href="#work" class="nav-link" data-section="work">Pengalaman</a>
+      <a href="#education" class="nav-link" data-section="education">Pendidikan</a>
+      <a href="#skills" class="nav-link" data-section="skills">Keahlian</a>
+      <a href="#contact" class="nav-link" data-section="contact">Kontak</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="printBtn" type="button" aria-label="Unduh / Cetak CV">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav drawer -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="#about" class="drawer-link" data-section="about">01 — Profil</a>
+  <a href="#work" class="drawer-link" data-section="work">02 — Pengalaman</a>
+  <a href="#education" class="drawer-link" data-section="education">03 — Pendidikan</a>
+  <a href="#skills" class="drawer-link" data-section="skills">04 — Keahlian</a>
+  <a href="#contact" class="drawer-link" data-section="contact">05 — Kontak</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero reveal" id="about">
+    <div class="hero-inner">
+      <div class="hero-portrait">
+        <div class="portrait-frame">
+          <img src="kingvon.jpeg" alt="Foto profesional Raditya Le, Lawliet">
+        </div>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="50" y="57" text-anchor="middle" class="seal-text">R · L · L</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Daftar&nbsp;Riwayat&nbsp;Hidup</p>
+        <h1 class="display">Raditya <br>Le, Lawliet, <span class="italic">S.H., M.H., Ph.D.</span></h1>
+        <p class="subtitle">Associate Litigasi Senior</p>
+        <p class="lede">Menghadirkan keahlian hukum yang mumpuni, strategi litigasi yang kuat, dan advokasi klien yang teguh — menjembatani tantangan hukum yang kompleks menuju penyelesaian yang tegas dan berdampak besar.</p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="downloadBtn" type="button">
+            <span>Unduh CV</span>
+          </button>
+          <a href="#work" class="btn btn-secondary">
+            <span>Lihat Portofolio</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-line" aria-hidden="true"></div>
+  </section>
+
+  <!-- STATS / TRACK RECORD -->
+  <section class="stats reveal" id="stats" aria-label="Rekam jejak">
+    <div class="section-inner">
+      <div class="stats-grid">
+        <div class="stat">
+          <p class="stat-number" data-count="67" data-suffix="%">0%</p>
+          <p class="stat-label">Tingkat Kemenangan Persidangan</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" data-count="150" data-suffix="+">0+</p>
+          <p class="stat-label">Perkara Ditangani</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" data-count="10" data-suffix="+">0+</p>
+          <p class="stat-label">Tahun Pengalaman Litigasi</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number" data-count="40" data-suffix="+">0+</p>
+          <p class="stat-label">Klien Korporasi Dilayani</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="work">
+    <div class="section-inner">
+      <h2 class="section-title reveal"><span class="section-number">02</span>Pengalaman</h2>
+
+      <div class="timeline">
+        <div class="timeline-track" aria-hidden="true"></div>
+
+        <article class="timeline-card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l7 4v2H5V7l7-4zM5 21h14M6 21v-8m4 8v-8m4 8v-8m4 8v-8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Associate Senior</h3>
+              <span class="card-date">Jan 2020 — Sekarang</span>
+            </div>
+            <p class="card-org">Le &amp; Associates</p>
+            <ul class="card-list">
+              <li>Bertindak sebagai penasihat hukum utama dalam persidangan komersial berisiko tinggi, meraih putusan dan penyelesaian yang menguntungkan.</li>
+              <li>Menyusun berkas perkara, permohonan, dan gugatan hukum yang kompleks untuk pengadilan negeri maupun federal.</li>
+              <li>Membimbing associate junior dan paralegal dalam strategi litigasi serta riset hukum.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M14 3v5h5M6 3h8l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Associate Junior</h3>
+              <span class="card-date">Mar 2016 — Des 2020</span>
+            </div>
+            <p class="card-org">Pearson Specter</p>
+            <ul class="card-list">
+              <li>Mengelola proses e-discovery dan tinjauan dokumen berskala besar untuk litigasi korporasi.</li>
+              <li>Melakukan riset hukum mendalam dan menyusun memorandum internal mengenai perkembangan yurisprudensi.</li>
+              <li>Berkoordinasi dengan para partner dalam mempersiapkan saksi dan logistik persidangan.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-inner">
+      <h2 class="section-title reveal"><span class="section-number">03</span>Riwayat Pendidikan</h2>
+
+      <div class="timeline">
+        <div class="timeline-track" aria-hidden="true"></div>
+
+        <article class="timeline-card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 9l9-5 9 5-9 5-9-5zM3 9v6c0 1.5 4 3.5 9 3.5s9-2 9-3.5V9M12 14v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Doktor Ilmu Hukum (Ph.D. in Law)</h3>
+              <span class="card-date">2013 — 2016</span>
+            </div>
+            <p class="card-org">Harvard Law School — Cambridge, Amerika Serikat</p>
+            <ul class="card-list">
+              <li>Disertasi meneliti strategi penyelesaian sengketa komersial lintas yurisdiksi.</li>
+              <li>Penerima beasiswa penuh program doktoral bidang hukum bisnis internasional.</li>
+              <li>Asisten riset pada pusat kajian hukum litigasi dan arbitrase.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 9l9-5 9 5-9 5-9-5zM3 9v6c0 1.5 4 3.5 9 3.5s9-2 9-3.5V9M12 14v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Magister Hukum (M.H.)</h3>
+              <span class="card-date">2011 — 2013</span>
+            </div>
+            <p class="card-org">Universitas Indonesia — Depok, Indonesia</p>
+            <ul class="card-list">
+              <li>Konsentrasi Hukum Bisnis dan Penyelesaian Sengketa Komersial.</li>
+              <li>Lulus dengan predikat cum laude, tesis mengenai hukum acara perdata modern.</li>
+              <li>Aktif sebagai asisten dosen mata kuliah Hukum Acara dan Litigasi.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 9l9-5 9 5-9 5-9-5zM3 9v6c0 1.5 4 3.5 9 3.5s9-2 9-3.5V9M12 14v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Sarjana Hukum (S.H.)</h3>
+              <span class="card-date">2007 — 2011</span>
+            </div>
+            <p class="card-org">Institut Teknologi Bandung — Bandung, Indonesia</p>
+            <ul class="card-list">
+              <li>Fokus studi pada Hukum Perdata, Hukum Korporasi, dan Hukum Acara.</li>
+              <li>Ketua Kelompok Studi Hukum dan delegasi kompetisi peradilan semu nasional.</li>
+              <li>Lulus dengan predikat terbaik di angkatannya.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <h2 class="section-title reveal"><span class="section-number">04</span>Keahlian &amp; Kompetensi</h2>
+
+      <div class="skills-grid">
+        <div class="panel reveal">
+          <div class="panel-head">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3l2.5 5.5L20 9l-4 4 1 5.5L12 16l-5 2.5 1-5.5-4-4 5.5-.5z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            <h3>Bidang Praktik</h3>
+          </div>
+          <div class="tag-cloud">
+            <span class="tag">Litigasi &amp; Persidangan</span>
+            <span class="tag">Hukum Korporasi</span>
+            <span class="tag">Riset Hukum</span>
+            <span class="tag">Advokasi Klien</span>
+            <span class="tag">Penyelesaian Sengketa</span>
+          </div>
+        </div>
+
+        <div class="panel reveal">
+          <div class="panel-head">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            <h3>Kompetensi Inti</h3>
+          </div>
+          <div class="bars">
+            <div class="bar-row">
+              <div class="bar-label"><span>Persiapan Persidangan</span><span class="bar-pct">95%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-value="95"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Penyusunan Berkas</span><span class="bar-pct">90%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-value="90"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label"><span>Negosiasi</span><span class="bar-pct">85%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-value="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-inner">
+      <h2 class="section-title reveal"><span class="section-number">05</span>Mari Terhubung</h2>
+      <p class="section-sub reveal">Terbuka untuk diskusi konsultasi hukum atau kerja sama pendampingan hukum.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@anda.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" placeholder="Bagaimana kami bisa membantu?" required></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">
+            <span id="submitLabel">Kirim Pesan</span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-links reveal">
+          <a class="contact-link" href="mailto:raditya@lelawliet.com">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 6h18v12H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+            <span>Raditya@Lawlietlaw.com</span>
+          </a>
+          <a class="contact-link" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M13.5 10.5l3-3a3.5 3.5 0 1 1 5 5l-4 4a3.5 3.5 0 0 1-5 0M10.5 13.5l-3 3a3.5 3.5 0 1 1-5-5l4-4a3.5 3.5 0 0 1 5 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="contact-link" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M4 21h16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+            <span>Profil Firma</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="brand-mark small">RLL</span>
+    <p>&copy; <span id="year"></span> Raditya Le, Lawliet, S.H., M.H., Ph.D. — Le &amp; Associates</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Kembali ke atas">
+  <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
